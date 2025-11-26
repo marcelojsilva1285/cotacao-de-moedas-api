@@ -1,0 +1,129 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  /* Cores Primárias */
+  --color-primary: #007BFF;
+  --color-text: #212529;
+
+  /* Cores Neutras */
+  --color-background: #FFFFFF;
+  --color-surface: #F8F9FA;
+  --color-border: #DEE2E6;
+
+  /* Cores de Destaque e Feedback */
+  --color-accent: #28A745;
+  --color-danger: #DC3545;
+}
+
+body {
+  background-color: var(--color-background);
+  font-family: "Poppins", sans-serif;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--color-text);
+}
+
+.container-app {
+  border: 1px dashed var(--color-border);
+  margin-top: 50px;
+  padding: 20px;
+  border-radius: 5px;
+
+  box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px;
+
+  h1 {
+    border-bottom: 2px dashed var(--color-border);
+    padding-bottom: 20px;
+    margin-bottom: 20px;
+    font-size: 1.5em;    
+    width: 60%;
+     
+  }
+
+}
+
+.currency-select {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 5px;
+  margin-bottom: 50px;
+
+  label {
+    font-size: 1em;
+    font-weight: 600;
+  }
+
+  select {
+    padding: 10px;
+    font-size: 1em;
+    font-weight: 500;
+    width: 60%;
+    border-radius: 5px;
+    border: 1px solid var(--color-border);
+    outline-color: var(--color-border);
+  }
+
+}
+
+.quotation-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  margin-bottom: 50px;
+
+  
+
+  .quotation-card--sell,
+  .quotation-card--buy {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    
+    background-color: var(--color-surface);
+    border: 1px dashed var(--color-border);
+    padding: 15px;
+    border-radius: 6px;
+
+    font-weight: 600;
+    font-size: 1em;
+
+  }
+
+}
+
+.simulation-section{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 10px;
+  h2{
+    border-top: 2px dashed var(--color-border);
+    padding-top: 20px;
+    font-weight: 600;
+  }
+
+  input{
+    padding: 10px;
+    font-size: 1em;
+    font-weight: 500;
+    width: 60%;
+    margin-bottom: 20px;
+    border-radius: 5px;
+    border: 1px solid var(--color-border);
+    outline-color: var(--color-border);
+
+    font-weight: 500;
+
+  }
+
+  p{
+    font-weight: 600;
+  }
+
+}

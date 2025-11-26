@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contação de Moedas</title>
+  <link rel="stylesheet" href="style.css">
+
+
+  <!-- Font  -->
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;500;600;700;800;900&display=swap"
+    rel="stylesheet">
+</head>
+
+<body>
+  <div class="container-app">
+    <h1 class="header-title">Cotação de Moedas</h1>
+
+    <div class="currency-select">
+      <label for="currency-select">Selecione a moeda:</label>
+      <select name="Moedas" id="currency-select">
+        <option option value="usd">Dólar</option>
+        <option value="eur">Euro</option>
+        <option value="ars">Peso Argentino</option>
+        <option value="clp">Peso Chileno</option>
+        <option value="uyu">Peso Uruguaio</option>
+      </select>
+    </div>
+
+    <div class="quotation-grid">
+      <div class="quotation-card--sell">
+        <span>VENDA (Você paga)</span>
+        <span id="sell-value">5,18</span>
+        <span class="currency">( por 1 USD )</span>
+      </div>
+      <div class="quotation-card--buy">
+        <span>COMPRA (Você recebe)</span>
+        <span id="buy-value">5,05</span>
+        <span class="currency">( por 1 USD )</span>
+      </div>
+    </div>
+
+    <div class="simulation-section">
+      <h2>Simule sua compra:</h2>
+      <input type="number" id="amount-input" placeholder="Informe o valor" min="1">
+      <p class="total-result">Total a pagar(BRL):
+        <span id="total-amount"></span>
+      </p>
+    </div>
+  </div>
+  <script type="module" src="index.js"></script>
+</body>
+
+</html>
